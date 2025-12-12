@@ -64,7 +64,7 @@ bacabaca-flutter-uts/
 ---
 
 ## 📸 Application Preview
-> Screenshots of the application interface are included in the **UTS report document**.
+| ![Smartphone Screenshot](https://github.com/VANDRAXX/-UTS_bacabaca/blob/main/UTS_Mobile.png) |
 
 ---
 
