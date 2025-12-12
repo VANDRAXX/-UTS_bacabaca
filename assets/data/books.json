@@ -1,0 +1,35 @@
+[
+  {
+    "id": "1",
+    "title": "Atomic Habits",
+    "author": "James Clear",
+    "category": "Self Improvement",
+    "rating": 4.8,
+    "pages": 320,
+    "description": "Buku tentang membangun kebiasaan kecil yang berdampak besar.",
+    "coverColor": "#8B5CF6",
+    "lastReadPage": 34
+  },
+  {
+    "id": "2",
+    "title": "The Psychology of Money",
+    "author": "Morgan Housel",
+    "category": "Finance",
+    "rating": 4.7,
+    "pages": 256,
+    "description": "Uang lebih banyak tentang perilaku daripada angka.",
+    "coverColor": "#22C55E",
+    "lastReadPage": 0
+  },
+  {
+    "id": "3",
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "category": "Programming",
+    "rating": 4.6,
+    "pages": 464,
+    "description": "Prinsip menulis kode yang bersih dan mudah dipahami.",
+    "coverColor": "#60A5FA",
+    "lastReadPage": 128
+  }
+]
